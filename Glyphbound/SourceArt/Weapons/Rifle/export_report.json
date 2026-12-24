@@ -1,0 +1,148 @@
+{
+  "hand_point_source": [
+    -0.0055,
+    0.19,
+    0.0
+  ],
+  "parts": {
+    "SM_Rifle_Body": {
+      "tris": 8197,
+      "min": [
+        -0.3098,
+        -0.0488,
+        -0.1438
+      ],
+      "max": [
+        0.6898,
+        0.058,
+        0.1438
+      ],
+      "materials": [
+        "carabina_roja",
+        "Rifle_Rail"
+      ],
+      "uv_maps": [
+        "UVMap",
+        "ImbueU"
+      ],
+      "custom_normals": true,
+      "offset_from_body": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Rifle_Trigger": {
+      "tris": 50,
+      "min": [
+        -0.0076,
+        -0.004,
+        -0.0447
+      ],
+      "max": [
+        0.0081,
+        0.0043,
+        0.0002
+      ],
+      "materials": [
+        "carabina_roja"
+      ],
+      "uv_maps": [
+        "UVMap",
+        "ImbueU"
+      ],
+      "custom_normals": true,
+      "offset_from_body": [
+        0.065,
+        -0.0,
+        0.003
+      ]
+    },
+    "SM_Rifle_WeakPointLight": {
+      "tris": 39,
+      "min": [
+        0.0218,
+        -0.0353,
+        0.1062
+      ],
+      "max": [
+        0.0848,
+        0.0355,
+        0.1394
+      ],
+      "materials": [
+        "Rifle_WeakPoint"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "custom_normals": true,
+      "offset_from_body": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Rifle_AmmoDisplay": {
+      "tris": 2,
+      "min": [
+        -0.0288,
+        -0.019,
+        0.1208
+      ],
+      "max": [
+        -0.0242,
+        0.019,
+        0.1392
+      ],
+      "materials": [
+        "Holo_AmmoDisplay"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "custom_normals": false,
+      "offset_from_body": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Rifle_Magazine": {
+      "tris": 84,
+      "min": [
+        -0.018,
+        -0.014,
+        -0.142
+      ],
+      "max": [
+        0.07,
+        0.014,
+        0.0
+      ],
+      "materials": [
+        "Rifle_Mag_Body",
+        "Rifle_Mag_Plate",
+        "Rifle_Mag_Glow"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "custom_normals": false,
+      "offset_from_body": [
+        0.158,
+        -0.0,
+        -0.028
+      ]
+    }
+  },
+  "magazine_out_offset": [
+    0.02,
+    -0.0,
+    -0.17
+  ],
+  "strip_y_source": [
+    -0.334,
+    -0.104
+  ]
+}

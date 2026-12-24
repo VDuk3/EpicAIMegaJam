@@ -51,3 +51,14 @@ Glyphbound/TeamTBD_*/
 
 # El proyecto editable de Glyphbound incluye su contenido mediante Git LFS.
 !/Glyphbound/Content/**
+
+# Archivos fuente editables de Glyphbound
+!/Glyphbound/SourceArt/
+!/Glyphbound/SourceArt/**
+/Glyphbound/SourceArt/**/Incoming/
+/Glyphbound/SourceArt/**/Saved/
+/Glyphbound/SourceArt/**/Intermediate/
+/Glyphbound/SourceArt/**/DerivedDataCache/
+/Glyphbound/SourceArt/**/Build/
+/Glyphbound/SourceArt/**/Binaries/
+/Glyphbound/SourceArt/**/*.zip

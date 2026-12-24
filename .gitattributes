@@ -18,3 +18,8 @@
 *.ogg filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.gif filter=lfs diff=lfs merge=lfs -text
+
+*.pxo filter=lfs diff=lfs merge=lfs -text
+*.mpeg filter=lfs diff=lfs merge=lfs -text
+# Conserva los bytes originales de los archivos fuente también en Windows.
+Glyphbound/SourceArt/** -text

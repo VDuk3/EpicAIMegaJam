@@ -1,0 +1,219 @@
+{
+  "hand_point_source": [
+    0.0,
+    0.15,
+    0.165
+  ],
+  "length_cm": 101.2,
+  "parts": {
+    "SM_Shotgun_Body": {
+      "tris": 31536,
+      "min_cm": [
+        -35.75,
+        -6.53,
+        -16.5
+      ],
+      "max_cm": [
+        65.48,
+        6.53,
+        22.51
+      ],
+      "materials": [
+        "Shotgun_Atlas"
+      ],
+      "uv_maps": [
+        "UVMap",
+        "ImbueU"
+      ],
+      "custom_normals": true,
+      "strip_loops": 6,
+      "offset_from_body_cm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Shotgun_Trigger": {
+      "tris": 111,
+      "min_cm": [
+        -2.12,
+        -0.59,
+        -5.33
+      ],
+      "max_cm": [
+        2.17,
+        0.36,
+        0.19
+      ],
+      "materials": [
+        "Shotgun_Atlas"
+      ],
+      "uv_maps": [
+        "UVMap",
+        "ImbueU"
+      ],
+      "custom_normals": true,
+      "strip_loops": 0,
+      "offset_from_body_cm": [
+        5.8,
+        -0.0,
+        0.6
+      ]
+    },
+    "SM_Shotgun_Pump": {
+      "tris": 5688,
+      "min_cm": [
+        -3.12,
+        -5.54,
+        -1.09
+      ],
+      "max_cm": [
+        3.9,
+        5.54,
+        4.75
+      ],
+      "materials": [
+        "Shotgun_Atlas"
+      ],
+      "uv_maps": [
+        "UVMap",
+        "ImbueU"
+      ],
+      "custom_normals": true,
+      "strip_loops": 0,
+      "offset_from_body_cm": [
+        49.9,
+        -0.0,
+        -10.45
+      ]
+    },
+    "SM_Shotgun_WeakPointLight": {
+      "tris": 108,
+      "min_cm": [
+        15.28,
+        -0.85,
+        16.02
+      ],
+      "max_cm": [
+        15.92,
+        2.55,
+        16.8
+      ],
+      "materials": [
+        "Shotgun_Light"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "custom_normals": true,
+      "strip_loops": 0,
+      "offset_from_body_cm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Shotgun_AmmoDisplay": {
+      "tris": 2,
+      "min_cm": [
+        18.68,
+        -1.65,
+        19.21
+      ],
+      "max_cm": [
+        19.02,
+        3.35,
+        21.69
+      ],
+      "materials": [
+        "Holo_AmmoDisplay"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "custom_normals": false,
+      "strip_loops": 0,
+      "offset_from_body_cm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Shotgun_Magazine": {
+      "tris": 316,
+      "min_cm": [
+        -3.07,
+        -1.03,
+        -1.79
+      ],
+      "max_cm": [
+        2.98,
+        1.03,
+        2.01
+      ],
+      "materials": [
+        "Shotgun_Shell_Hull",
+        "Shotgun_Shell_Base",
+        "Shotgun_Shell_Glow"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "custom_normals": true,
+      "strip_loops": 0,
+      "offset_from_body_cm": [
+        18.47,
+        -0.0,
+        -5.04
+      ]
+    }
+  },
+  "trigger_offset_cm": [
+    5.8,
+    -0.0,
+    0.6
+  ],
+  "pump_rest_offset_cm": [
+    49.9,
+    -0.0,
+    -10.45
+  ],
+  "pump_slide_offset_cm": [
+    -4.11,
+    0.0,
+    0.88
+  ],
+  "magazine_rest_offset_cm": [
+    18.47,
+    -0.0,
+    -5.04
+  ],
+  "magazine_out_offset_cm": [
+    -5.0,
+    0.0,
+    -1.81
+  ],
+  "muzzle_tip_cm": [
+    65.48,
+    0.06,
+    -1.24
+  ],
+  "ammo_display_centre_cm": [
+    18.85,
+    0.85,
+    20.45
+  ],
+  "strip_ends_source": [
+    [
+      0.0,
+      0.0799,
+      0.2985
+    ],
+    [
+      0.0,
+      0.1414,
+      0.3121
+    ]
+  ],
+  "energy_bar_on_sight": false
+}

@@ -1,0 +1,179 @@
+{
+  "hand_point_blender": [
+    0.325,
+    0.0,
+    0.0681
+  ],
+  "parts": {
+    "SM_Pistol_Body": {
+      "tris": 48587,
+      "min": [
+        -0.1748,
+        -0.0896,
+        -0.4507
+      ],
+      "max": [
+        0.8248,
+        0.1208,
+        0.3125
+      ],
+      "materials": [
+        "tripo_material_50e44d0b-5c36-48f2-a7a9-87d05b466f45",
+        "Refinished_gunmetal_panels",
+        "Refined_dark_receiver",
+        "FPS_SightHousing_Black",
+        "Optic_Frame_Machined_Black",
+        "Optic_Tinted_Transparent",
+        "Optic_Reticle_Element",
+        "Panel_Finish_Bezel",
+        "Panel_Finish_Element",
+        "Panel_Finish_Graphics",
+        "Trial_Magazine_DarkMetal",
+        "V4_dark_metal",
+        "V4_satin_edge",
+        "Refined_vent_recess",
+        "Refined_satin_silver"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "offset_from_body": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Pistol_Trigger": {
+      "tris": 1902,
+      "min": [
+        -0.1087,
+        -0.0212,
+        -0.1411
+      ],
+      "max": [
+        0.0256,
+        0.0256,
+        0.001
+      ],
+      "materials": [
+        "tripo_material_50e44d0b-5c36-48f2-a7a9-87d05b466f45",
+        "Refinished_gunmetal_panels",
+        "Refined_dark_receiver"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "offset_from_body": [
+        0.2884,
+        -0.0,
+        0.0
+      ]
+    },
+    "SM_Pistol_Magazine": {
+      "tris": 376,
+      "min": [
+        -0.1139,
+        -0.047,
+        -0.1735
+      ],
+      "max": [
+        0.0809,
+        0.047,
+        0.1185
+      ],
+      "materials": [
+        "Trial_Magazine_DarkMetal",
+        "Trial_Magazine_Silver"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "offset_from_body": [
+        0.0,
+        0.0,
+        -0.2931
+      ]
+    },
+    "SM_Pistol_EnergyBar": {
+      "tris": 1404,
+      "min": [
+        0.1965,
+        0.0848,
+        0.0384
+      ],
+      "max": [
+        0.4785,
+        0.0868,
+        0.0494
+      ],
+      "materials": [
+        "V4_element_emission"
+      ],
+      "uv_maps": [
+        "UVMap",
+        "ImbueU"
+      ],
+      "cells": 13,
+      "offset_from_body": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Pistol_WeakPointLight": {
+      "tris": 108,
+      "min": [
+        0.5715,
+        0.0628,
+        0.0384
+      ],
+      "max": [
+        0.6385,
+        0.0648,
+        0.0494
+      ],
+      "materials": [
+        "WeakPoint_Indicator"
+      ],
+      "uv_maps": [
+        "UVMap",
+        "ImbueU"
+      ],
+      "offset_from_body": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SM_Pistol_AmmoDisplay": {
+      "tris": 2,
+      "min": [
+        -0.1145,
+        -0.055,
+        0.1309
+      ],
+      "max": [
+        -0.1145,
+        0.055,
+        0.1889
+      ],
+      "materials": [
+        "Holo_AmmoDisplay"
+      ],
+      "uv_maps": [
+        "UVMap"
+      ],
+      "offset_from_body": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "magazine_out_offset": [
+    -0.1215,
+    0.0,
+    -0.2411
+  ],
+  "trigger_pull_deg_about_blender_y": -8.0
+}

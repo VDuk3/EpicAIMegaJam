@@ -1,0 +1,15 @@
+orm_symbol: clone from offset dy=-34 dx=52 ring_mse=0.00550
+v4_matrix_patch: clone from offset dy=-72 dx=244 ring_mse=0.00914
+v4_drawing_patch: clone from offset dy=-144 dx=-108 ring_mse=0.02650
+old_flat_patch_a: clone from offset dy=-250 dx=-24 ring_mse=0.01940
+symbol_label: clone from offset dy=-194 dx=102 ring_mse=0.00753
+tiny_text: clone from offset dy=-116 dx=14 ring_mse=0.00355
+old_flat_patch_b: grain from offset dy=-134 dx=-250 ring_mse=0.12202
+edge_text_left: clone from offset dy=-218 dx=210 ring_mse=0.00517
+qr_like_block: clone from offset dy=-166 dx=-72 ring_mse=0.00214
+vertical_text: clone from offset dy=-222 dx=-226 ring_mse=0.00753
+cyan_label_digits: harmonic fill
+rear_column_a: harmonic fill
+rear_column_b: harmonic fill
+rear_top_column: harmonic fill
+dial_arc: harmonic fill
