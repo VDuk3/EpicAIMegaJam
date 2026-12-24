@@ -48,3 +48,6 @@ Glyphbound/TeamTBD_*/
 
 # Unused pack assets taken out of Content (2026-11-15), kept outside the project in case one is needed again
 /_RemovedContent/
+
+# El proyecto editable de Glyphbound incluye su contenido mediante Git LFS.
+!/Glyphbound/Content/**
